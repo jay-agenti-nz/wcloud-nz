@@ -324,3 +324,11 @@ section { padding: 88px 0; }
 .appstore img { height: 54px; width: auto; }
 .appstore:hover { transform: translateY(-1px); }
 .appstore:focus-visible { outline: 3px solid var(--terra); outline-offset: 3px; }
+/* Hero: one line each for customers and shops */
+.aud-list { display: grid; gap: 10px; margin: 4px 0 24px; max-width: 520px; }
+.aud { border-radius: 18px; padding: 12px 16px 13px; }
+.aud-cust { background: var(--p-pink); }
+.aud-shop { background: var(--p-blue); }
+.aud-tag { display: block; font: 700 1.35rem/1 var(--hand); color: var(--terra); margin-bottom: 4px; }
+.aud p { margin: 0; font-size: 1rem; line-height: 1.5; color: #4A403A; }
+.hero .lead { margin-bottom: 16px; }

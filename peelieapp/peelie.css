@@ -335,3 +335,10 @@ section { padding: 88px 0; }
 /* "I own a shop" as a text link under the App Store badge */
 .shop-link { display: inline-block; margin-top: 14px; color: var(--ink); font-weight: 800; text-decoration: underline; text-decoration-color: var(--terra); text-decoration-thickness: 2px; text-underline-offset: 5px; }
 .shop-link:hover { color: var(--terra); }
+/* Shown only while a poster scan on iPhone/iPad heads to the App Store */
+.store-note { display: none; }
+html.to-store .store-note { display: flex; align-items: center; gap: 12px; position: fixed; z-index: 30; left: 16px; right: 16px; bottom: 16px; max-width: 520px; margin: 0 auto; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 14px 16px; box-shadow: 0 18px 40px -16px rgba(42,37,34,.4); }
+.store-note img { width: 44px; height: 44px; border-radius: 11px; flex: none; }
+.store-note p { margin: 0; line-height: 1.35; }
+.store-note b { display: block; font-family: var(--display); font-size: 1.1rem; }
+.store-note span { font-size: .92rem; color: var(--muted); }

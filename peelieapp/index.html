@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/peelieapp/peelie.css?v=c4a16f84dc">
+<link rel="stylesheet" href="/peelieapp/peelie.css?v=dc0e2481cf">
 
 <!-- GA4 on the live domains only (same as the rest of wcloud.nz). -->
 <script>
@@ -217,6 +217,27 @@
 </script>
 
 <main id="main">
+<script>
+  // Shop window posters link to /peelieapp/?shop=<id>. Someone scanning one
+  // on an iPhone or iPad wants the app, so go straight to the App Store.
+  // (iPads can report themselves as Macs, so touch support decides.)
+  (function () {
+    try {
+      if (!/[?&]shop=/.test(location.search)) return;
+      var ua = navigator.userAgent;
+      var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      if (!ios) return;
+      document.documentElement.classList.add('to-store');
+      // Wait until the page has loaded, so it is complete behind the App Store.
+      var go = function () { setTimeout(function () { location.replace('https://apps.apple.com/nz/app/peelie-digital-stamp-card/id6836624823'); }, 250); };
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+    } catch (e) {}
+  })();
+</script>
+<div class="store-note" role="status">
+  <img src="/peelieapp/img/icon-180.png" alt="" width="44" height="44">
+  <p><b>Opening the App Store…</b><span>Not opening? <a href="https://apps.apple.com/nz/app/peelie-digital-stamp-card/id6836624823">Tap here to get Peelie</a>.</span></p>
+</div>
 
   <section class="hero">
     <div class="wrap">

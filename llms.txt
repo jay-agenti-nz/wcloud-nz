@@ -67,7 +67,7 @@ Jay D Vera, the founder of White Cloud, is also a Christchurch photographer and 
 
 ## Peelie (White Cloud's own app)
 Peelie is a digital loyalty stamp card app for any business with regulars: cafés, restaurants and bakeries, hair and nail salons, barbers, massage and day spas, photography studios, bookshops, gift and toy shops, made by White Cloud. It replaces paper stamp and loyalty cards. Launching in Christchurch (Ōtautahi), New Zealand, and available worldwide on the App Store.
-- Status: coming soon to the App Store. Works on iPhone, iPad and iPhone Duo. Not on Android yet.
+- Status: available now on the App Store (https://apps.apple.com/nz/app/peelie-digital-stamp-card/id6836624823). Works on iPhone, iPad and iPhone Duo. Not on Android yet.
 - For customers: at the counter, open Peelie, tap "Get my sticker" and show your QR code (or the code under it, like PL-7K2QX9). Staff scan it with the shop's own phone or iPad and the sticker lands on the card; location isn't needed. Snap a photo of what you got (a coffee, a meal, a new book) and it becomes the sticker, or pick a ready-made one. Fill the card to get the shop's reward. Every sticker is kept in a sticker-book diary you can download.
 - Customers never pay. Sign in with Apple, or with email (a sign-in link and a 6-digit code); no passwords.
 - For shops: card designer, staff check in once a shift with their own PIN, ads and offers (notifications only to customers who opted in, at most two a week), plain-English analytics, and a printable window poster with QR code. Shops install the Peelie app on their own phone or iPad at the counter; no scanners or till changes. New shops are approved by the Peelie team before they can post.

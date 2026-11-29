@@ -319,3 +319,8 @@ section { padding: 88px 0; }
 @media (max-width: 560px) { .uses { grid-template-columns: 1fr; } }
 @media (min-width: 561px) and (max-width: 900px) { .devices .duo { right: 5%; } }
 @media (max-width: 360px) { .top { padding: 0 10px; } .top .bar { gap: 8px; padding: 0 8px 0 10px; } .brand { gap: 7px; } .brand img { width: 32px; height: 32px; } .brand b { font-size: 1.15rem; } .top .bar nav .pill { padding: 8px 11px; font-size: .8rem; margin-left: 0; } .menu-btn { width: 40px; height: 40px; margin-left: 2px; } }
+/* Apple's official "Download on the App Store" badge (used as supplied) */
+.appstore { display: inline-flex; border-radius: 12px; line-height: 0; transition: transform .15s; }
+.appstore img { height: 54px; width: auto; }
+.appstore:hover { transform: translateY(-1px); }
+.appstore:focus-visible { outline: 3px solid var(--terra); outline-offset: 3px; }

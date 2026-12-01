@@ -3,21 +3,36 @@
 Lives in `.claude/` so it is never published, same reason the preview
 server and OG renderer do. Nothing here appears on the site.
 
-Last updated: 2026-09-09 · supersedes the $500–$700 range and the
-plan v2 $250/$280–300/$600 scaling notes.
+Last updated: 2026-12-01 · monthly-only. Supersedes the NZ$399 one-off
+standard package (2026-09-09), the $500–$700 range and the plan v2
+$250/$280–300/$600 scaling notes.
 
 ## What the public page says
 
-`/shoot-and-create` shows one price and the package under it:
+`/shoot-and-create` now sells one thing, a monthly package:
 
-> **NZ$399** — standard package, starting price
-> - **15** edited photos, ready to post
-> - **3** short-form vertical clips, cut and captioned
-> - **2–3** posts a week for one to two months
+> **NZ$799 a month** incl. GST — monthly content package
+> - **2** photo + video shoot days a month
+> - **30** edited photos, ready to post
+> - **6** Reels, cut and captioned
 
-Plus a line that bigger events, longer days and extra clips are quoted
-on top, and a banner offering monthly content on request. Every job
-still gets one fixed number by reply, same day, in writing.
+No public one-off shoot any more. Events and bigger jobs get one fixed
+number by reply, same day, in writing. Minimum term and billing
+(start of month? cancel any time?) are not on the page yet; decide and
+add them.
+
+## Effective rate on $799
+
+Rough time per month: 2 shoot days on site with travel (~5 hrs), editing
+30 photos (~2.5 hrs), 6 captioned Reels (~7–9 hrs), admin and planning
+(~1.5 hrs): call it 16–18 hours, so roughly **$45–$50/hr gross**, the
+same rate as the old $399 package. Reels are the item that moves; time
+the first couple of months before deciding whether $799 holds.
+
+## Old one-off reference (no longer advertised)
+
+The table below is the September 2026 one-off pricing, kept for quotes
+already sent and for anyone who asks for a single shoot.
 
 ## Quoting reference
 
